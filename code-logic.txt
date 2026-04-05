@@ -1,0 +1,4 @@
+Data Entry: Two 3 by 3 matrices (A and B) are entered into the system. 
+Analysis Phase: While the row sums of matrix A (X) are being calculated from one branch, the largest element of matrix B (Y) is found from the other branch. 
+Decision Mechanism: (X > Y) The central decision diamond is your if-else block; it is here where it is determined which matrix will be transposed. 
+Operation: The rows and columns of the selected matrix are swapped (Transpose function). Final: The resulting new matrix is multiplied by the other one using that famous triple loop (i, j, k) and the result is displayed on the screen.
